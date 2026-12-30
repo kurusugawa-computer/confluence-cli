@@ -15,8 +15,7 @@ logger = logging.getLogger(__name__)
 class BodyRepresentation(Enum):
     """
     ページの中身の表現方法。
-    各フィールドの説明は以下のドキュメントの説明を引用しています。
-    https://docs.atlassian.com/atlassian-confluence/6.6.0/com/atlassian/confluence/api/model/content/ContentRepresentation.html
+    各フィールドの説明はAtlassianのContentRepresentation APIドキュメントから引用しています。
     """
 
     STORAGE = "storage"
