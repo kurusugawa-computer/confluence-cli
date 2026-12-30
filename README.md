@@ -1,5 +1,5 @@
 # confluence-cli
-Confluence v6.15.7を操作するためのCLIです。
+Confluenceを操作するためのCLIです。
 
 
 [![Test](https://github.com/kurusugawa-computer/confluence-cli/actions/workflows/lint-test.yml/badge.svg)](https://github.com/kurusugawa-computer/confluence-cli/actions/workflows/lint-test.yml)

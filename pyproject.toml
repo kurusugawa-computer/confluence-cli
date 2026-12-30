@@ -1,7 +1,7 @@
 [project]
 name = "kci-confluence-cli"
 dynamic = ["version"]
-description = "Confluence v6.15.7を操作するためのCLIです。"
+description = "Confluenceを操作するためのCLIです。"
 authors = [{ name = "Kurusugawa Computer Inc." }]
 license = { text = "MIT" }
 readme = "README.md"

@@ -1,7 +1,7 @@
 confluence-cli documentation
 ==================================================
 
-confluence-cliは、Confluence v6.15.7を操作するためのコマンドラインツールです。
+confluence-cliは、Confluenceを操作するためのコマンドラインツールです。
 
 --------------------------------------------------
 Table of Contents
